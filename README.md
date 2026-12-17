@@ -260,5 +260,5 @@ A revisão do `security-reviewer` mudou três cartões. Um exemplo: o cartão 4 
 **William Medeiros Silva** · AI SRE | AI Platform Engineer | Forward Deployed Engineer
 [LinkedIn](<seu-link-do-linkedin>)
 
-🎓 Trilha 1 · Infra & Operations, The Cloud Bootcamp
+🎓 Trilha 1 · Infra & Operations, The Cloud Bootcamp.
 Construído na prática durante o AI Agents Bootcamp (The Cloud Bootcamp). · Built hands-on during the AI Agents Bootcamp (The Cloud Bootcamp).
